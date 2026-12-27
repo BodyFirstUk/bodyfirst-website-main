@@ -40,8 +40,8 @@ const WhatWeTreatDetail = () => {
   return (
     <div className="min-h-screen bg-transparent">
       <SEO
-        title={`${category.title} | Body First UK`}
-        description={detailContent.overview || 'Expert physiotherapy and treatment for conditions in Hampton Hill, London.'}
+        title={category.seoTitle || `${category.title} | Body First UK`}
+        description={category.seoDescription || detailContent.overview || 'Expert physiotherapy and treatment for conditions in Hampton Hill, London.'}
         canonical={`https://bodyfirst.uk/what-we-treat/${category.slug}`}
       />
       {/* Hero Section */}

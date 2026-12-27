@@ -31,8 +31,8 @@ const ServiceDetailPage = () => {
   return (
     <div className="min-h-screen bg-transparent">
       <SEO
-        title={`${service.name} | ${'Body First UK'}`}
-        description={service.shortDescription || service.heroDescription || 'Expert physiotherapy services at Body First UK in Hampton Hill, London.'}
+        title={service.seoTitle || `${service.name} | Body First UK`}
+        description={service.seoDescription || service.shortDescription || service.heroDescription || 'Expert physiotherapy services at Body First UK in Hampton Hill, London.'}
         canonical={`https://bodyfirst.uk/services/${service.slug}`}
       />
       {/* Hero Section */}
