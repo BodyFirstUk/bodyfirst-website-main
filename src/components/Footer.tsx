@@ -125,6 +125,16 @@ const Footer = () => {
                   Physiotherapy in Epsom
                 </Link>
               </li>
+              <li>
+                <Link to="/locations/whitton" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Whitton
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/hounslow" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Hounslow
+                </Link>
+              </li>
             </ul>
           </div>
 
