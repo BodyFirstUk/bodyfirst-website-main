@@ -1,0 +1,89 @@
+// src/data/locationsData.ts
+// Location landing pages: the clinic is in Hampton Hill; these pages serve
+// patients searching from nearby towns.
+
+export interface LocationInfo {
+  slug: string;
+  name: string;
+  seoTitle: string;
+  seoDescription: string;
+  intro: string[];
+  travelNote: string;
+  nearbyAreas: string[];
+}
+
+export const locationsData: LocationInfo[] = [
+  {
+    slug: "teddington",
+    name: "Teddington",
+    seoTitle: "Physiotherapy in Teddington | Physio Clinic — Body First UK",
+    seoDescription:
+      "Looking for a physiotherapist in Teddington? Body First UK is minutes away in Hampton Hill — HCPC-registered physios, from £65, evening & Sunday hours. Book now.",
+    intro: [
+      "If you're looking for a physiotherapist in Teddington, Body First UK is just a few minutes away in Hampton Hill — a short drive over Teddington Lock or down the High Street. Our clinic offers expert physiotherapy, sports massage, shockwave therapy and dry needling, with appointments from 9am to 8pm on weekdays and on Sunday mornings and afternoons.",
+      "We treat the conditions Teddington patients come to us with every week: back pain and sciatica, running and rugby injuries from Bushy Park and the local clubs, shoulder and knee pain, and rehabilitation after surgery. Every treatment plan starts with a thorough assessment, so we treat the cause of your pain — not just the symptoms.",
+    ],
+    travelNote:
+      "From Teddington town centre we're around 5 minutes by car via Park Road and Hampton Hill High Street, or a short bus ride (routes 285, R68 and 33 stop nearby). Free and metered parking is available around Hampton Hill High Street.",
+    nearbyAreas: ["Teddington", "Hampton Wick", "Fulwell", "Strawberry Hill", "Hampton Hill"],
+  },
+  {
+    slug: "twickenham",
+    name: "Twickenham",
+    seoTitle: "Physiotherapy in Twickenham | Physio Clinic — Body First UK",
+    seoDescription:
+      "Physiotherapy for Twickenham patients at Body First UK, Hampton Hill — sports injuries, back pain, shockwave therapy from £65. HCPC-registered. Book online today.",
+    intro: [
+      "Body First UK welcomes many patients from Twickenham, just across the river in Hampton Hill. Whether it's a rugby injury from the local clubs, pain from training for the London Marathon, or a stiff neck from desk work, our HCPC-registered physiotherapists will assess you properly and build a recovery plan around your goals.",
+      "Our services include hands-on physiotherapy, sports massage, shockwave therapy for stubborn tendon pain, dry needling, and foot scan & gait analysis for runners. We are registered with all major insurers including Bupa, AXA, Aviva and Vitality, and treatment starts from £65 with transparent pricing.",
+    ],
+    travelNote:
+      "From Twickenham we're about 10 minutes by car via the A316 or through Strawberry Hill and Fulwell. Buses 33 and R70 stop close to the clinic, and Hampton station (a short walk away) connects to Twickenham in minutes.",
+    nearbyAreas: ["Twickenham", "Strawberry Hill", "Whitton", "St Margarets", "Fulwell"],
+  },
+  {
+    slug: "hampton",
+    name: "Hampton",
+    seoTitle: "Physiotherapy in Hampton | Physio Clinic — Body First UK",
+    seoDescription:
+      "Your local physiotherapy clinic for Hampton — Body First UK in Hampton Hill. Back pain, sports injuries, post-surgery rehab from £65. Book online or call today.",
+    intro: [
+      "Body First UK is the local physiotherapy clinic for Hampton residents — we're based right next door in Hampton Hill, at 38 High Street. Our team treats back and neck pain, joint problems, sports injuries and post-surgical rehabilitation, combining hands-on treatment with exercise programmes that fit real life.",
+      "With weekday appointments until 8pm and Sunday opening, it's easy to fit treatment around work and family. We're HCPC and CSP registered, accept all major health insurance, and publish our prices openly — treatment starts from £65 with no hidden costs.",
+    ],
+    travelNote:
+      "From Hampton village we're 3–4 minutes by car up Hampton Hill, or a short ride on the 111 or R68 bus. Hampton station is close by, and there's parking around the High Street.",
+    nearbyAreas: ["Hampton", "Hampton Hill", "Hampton Court", "Hampton Wick", "Hanworth"],
+  },
+  {
+    slug: "fulwell",
+    name: "Fulwell",
+    seoTitle: "Physiotherapy in Fulwell | Physio Clinic — Body First UK",
+    seoDescription:
+      "Physiotherapy near Fulwell at Body First UK, Hampton Hill — minutes from Fulwell station. Sports injuries, back pain & rehab from £65. Book your assessment today.",
+    intro: [
+      "Living in Fulwell? Your nearest physiotherapy clinic is Body First UK in Hampton Hill — a few minutes' walk or drive from Fulwell station. We help local patients recover from sports injuries, manage back, neck and joint pain, and get back to the activities they love, from Bushy Park runs to weekend football.",
+      "Your first appointment includes a full assessment and a clear treatment plan. Alongside physiotherapy we offer sports massage, dry needling, shockwave therapy, ultrasound therapy and lymphatic drainage, all under one roof, with evening and Sunday appointments available.",
+    ],
+    travelNote:
+      "We're roughly half a mile from Fulwell station — an easy walk down Wellington Road, or 2 minutes by car. The 33, 481 and R70 buses also stop nearby on Hampton Hill High Street.",
+    nearbyAreas: ["Fulwell", "Hampton Hill", "Teddington", "Twickenham", "Hampton"],
+  },
+  {
+    slug: "sunbury",
+    name: "Sunbury",
+    seoTitle: "Physiotherapy in Sunbury | Physio Clinic — Body First UK",
+    seoDescription:
+      "Physiotherapy for Sunbury-on-Thames patients at Body First UK, Hampton Hill. Expert physio, shockwave & sports massage from £65. Easy drive via the A308. Book now.",
+    intro: [
+      "Patients from Sunbury-on-Thames choose Body First UK in Hampton Hill for physiotherapy that goes beyond a quick rub and a sheet of exercises. Our clinicians take time to find the root cause of your problem — whether it's back pain, a running injury, a frozen shoulder or recovery after surgery — and agree a plan with measurable progress.",
+      "The clinic offers physiotherapy, osteopathy, sports massage, shockwave therapy, dry needling and gait analysis, with appointments until 8pm on weekdays and on Sundays. We're registered with Bupa, AXA, Aviva, Vitality and other major insurers, and self-pay treatment starts from £65.",
+    ],
+    travelNote:
+      "From Sunbury we're about 10–12 minutes by car via the A308 through Hampton. Kempton Park and Sunbury Cross are on the way, and there's parking around Hampton Hill High Street when you arrive.",
+    nearbyAreas: ["Sunbury-on-Thames", "Kempton Park", "Hampton", "Ashford", "Shepperton"],
+  },
+];
+
+export const findLocationBySlug = (slug: string): LocationInfo | undefined =>
+  locationsData.find((l) => l.slug === slug);
