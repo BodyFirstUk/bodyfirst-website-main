@@ -38,8 +38,8 @@ export function getPageMeta(url: string): { title: string; description: string; 
     const slug = url.slice('/services/'.length);
     const service = servicesData.find((s) => s.slug === slug);
     if (service) return {
-      title: `${service.name} | Body First UK`,
-      description: service.shortDescription || service.heroDescription,
+      title: service.seoTitle || `${service.name} | Body First UK`,
+      description: service.seoDescription || service.shortDescription || service.heroDescription,
       canonical: `${BASE_URL}/services/${slug}`,
     };
   }
@@ -48,8 +48,8 @@ export function getPageMeta(url: string): { title: string; description: string; 
     const slug = url.slice('/what-we-treat/'.length);
     const cat = treatmentCategories.find((c) => c.slug === slug);
     if (cat) return {
-      title: `${cat.title} Treatment | Body First UK Physiotherapy`,
-      description: cat.shortDescription,
+      title: cat.seoTitle || `${cat.title} Treatment | Body First UK Physiotherapy`,
+      description: cat.seoDescription || cat.shortDescription,
       canonical: `${BASE_URL}/what-we-treat/${slug}`,
     };
   }
