@@ -78,6 +78,54 @@ const Footer = () => {
                 </a>
               </li>
             </ul>
+            <h3 className="text-lg font-semibold mb-4 mt-8">Areas We Serve</h3>
+            <ul className="space-y-2">
+              <li>
+                <Link to="/locations/teddington" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Teddington
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/twickenham" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Twickenham
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/hampton" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Hampton
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/fulwell" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Fulwell
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/sunbury" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Sunbury
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/kingston" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Kingston
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/molesey" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Molesey
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/esher" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Esher
+                </Link>
+              </li>
+              <li>
+                <Link to="/locations/epsom" className="text-gray-400 hover:text-white transition-colors">
+                  Physiotherapy in Epsom
+                </Link>
+              </li>
+            </ul>
           </div>
 
           {/* Contact */}
