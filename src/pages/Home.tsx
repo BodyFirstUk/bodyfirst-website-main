@@ -88,8 +88,8 @@ const Home = () => {
       <SEO title={seoConfig.home.title} description={seoConfig.home.description} canonical={'https://bodyfirst.uk/'} />
       {/* Hero Section (your existing Hero; will look teal if Option A is applied) */}
       <Hero
-        title="Move Better Feel Stronger"
-        subtitle="Elite Physiotherapy & Wellness"
+        title="Physiotherapy Clinic in Hampton Hill"
+        subtitle="Move Better, Feel Stronger"
         description="At Body First UK, we combine expert physiotherapy with cutting-edge wellness treatments to help you move better, feel stronger, and live pain-free."
         ctaPrimary="Book Now"
         ctaSecondary="Contact Us"
