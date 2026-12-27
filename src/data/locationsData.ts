@@ -139,6 +139,34 @@ export const locationsData: LocationInfo[] = [
       "From Epsom we're around 25 minutes by car via the A240 and A308 through Kingston and Hampton Court. Epsom station trains run to Raynes Park and Wimbledon, where you can connect towards Hampton Court and Hampton.",
     nearbyAreas: ["Epsom", "Ewell", "Stoneleigh", "Ashtead", "Chessington"],
   },
+  {
+    slug: "whitton",
+    name: "Whitton",
+    seoTitle: "Physiotherapy in Whitton | Physio Clinic — Body First UK",
+    seoDescription:
+      "Physiotherapy for Whitton patients at Body First UK, Hampton Hill — minutes away. Back pain, sports injuries & rehab from £65. HCPC-registered. Book online today.",
+    intro: [
+      "Whitton is one of the closest communities to our Hampton Hill clinic — Body First UK is a few minutes away on the High Street. We treat Whitton patients for back and neck pain, running and rugby injuries, shoulder and knee problems, and rehabilitation after surgery, always starting with a thorough assessment.",
+      "As well as physiotherapy we offer sports massage, dry needling, shockwave therapy, osteopathy and foot scan & gait analysis under one roof. With appointments until 8pm on weekdays and Sunday opening, treatment fits around work and family life — and prices start from £65, published openly.",
+    ],
+    travelNote:
+      "From Whitton we're about 5 minutes by car via Nelson Road and Hampton Hill, or a short ride on the 481 or H22 bus. Whitton station is close to the A316 for an easy drive over.",
+    nearbyAreas: ["Whitton", "Twickenham", "Fulwell", "Hampton Hill", "Hounslow"],
+  },
+  {
+    slug: "hounslow",
+    name: "Hounslow",
+    seoTitle: "Physiotherapy in Hounslow | Physio Clinic — Body First UK",
+    seoDescription:
+      "Physiotherapy for Hounslow patients at Body First UK, Hampton Hill — expert physio, shockwave & sports massage from £65. HCPC-registered, all insurers. Book now.",
+    intro: [
+      "Patients from Hounslow come to Body First UK in Hampton Hill for physiotherapy that starts with listening: a full assessment, a clear explanation of what's causing your pain, and a treatment plan with measurable progress. We treat back pain and sciatica, sports injuries, joint and muscle pain, and post-surgical rehabilitation.",
+      "The clinic brings together physiotherapy, osteopathy, sports massage, shockwave therapy, dry needling and gait analysis, so your care isn't limited to one approach. We're registered with Bupa, AXA, Aviva, Vitality and other major insurers, and self-pay treatment starts from £65.",
+    ],
+    travelNote:
+      "From Hounslow town centre we're around 12–15 minutes by car via the A314 through Hanworth, or the 111 bus runs from Hounslow towards Hampton and stops near the clinic.",
+    nearbyAreas: ["Hounslow", "Hanworth", "Whitton", "Isleworth", "Feltham"],
+  },
 ];
 
 export const findLocationBySlug = (slug: string): LocationInfo | undefined =>
