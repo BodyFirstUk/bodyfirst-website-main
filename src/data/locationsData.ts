@@ -167,6 +167,20 @@ export const locationsData: LocationInfo[] = [
       "From Hounslow town centre we're around 12–15 minutes by car via the A314 through Hanworth, or the 111 bus runs from Hounslow towards Hampton and stops near the clinic.",
     nearbyAreas: ["Hounslow", "Hanworth", "Whitton", "Isleworth", "Feltham"],
   },
+  {
+    slug: "hanworth",
+    name: "Hanworth",
+    seoTitle: "Physiotherapy in Hanworth | Physio Clinic — Body First UK",
+    seoDescription:
+      "Physiotherapy for Hanworth patients at Body First UK, Hampton Hill — just down the road. Back pain, sports injuries & shockwave from £65. Book online today.",
+    intro: [
+      "Hanworth is right on our doorstep — Body First UK in Hampton Hill is just down Hampton Road West. We look after Hanworth patients with back and neck pain, sports and gym injuries, shoulder, hip and knee problems, and structured rehabilitation after surgery or fractures.",
+      "Your treatment can combine physiotherapy with sports massage, dry needling, shockwave therapy, osteopathy and foot scan & gait analysis, all in one clinic. Evening appointments run until 8pm Monday to Friday and we're open Sundays too, with clear self-pay prices from £65 and cover from all major insurers.",
+    ],
+    travelNote:
+      "From Hanworth we're about 5 minutes by car via Hampton Road West (A312) into Hampton Hill, or a short hop on the 111 or 285 bus. Free and paid parking is available near the High Street.",
+    nearbyAreas: ["Hanworth", "Feltham", "Hampton", "Sunbury", "Hounslow"],
+  },
 ];
 
 export const findLocationBySlug = (slug: string): LocationInfo | undefined =>
