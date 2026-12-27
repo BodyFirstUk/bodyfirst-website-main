@@ -19,6 +19,8 @@ import PricesInsurance from './pages/PricesInsurance';
 import Contact from './pages/Contact';
 import WhyUs from './pages/WhyUs';
 import BookPage from './components/BookPage';
+import LocationPage from './pages/LocationPage';
+import LegalPage from './pages/LegalPage';
 
 import './styles/globals.css';
 
@@ -48,6 +50,13 @@ function App() {
             <Route path="/why-us" element={<WhyUs />} />
             <Route path="/prices" element={<PricesInsurance />} />
             <Route path="/contact" element={<Contact />} />
+
+            {/* Locations */}
+            <Route path="/locations/:slug" element={<LocationPage />} />
+
+            {/* Legal */}
+            <Route path="/terms" element={<LegalPage kind="terms" />} />
+            <Route path="/privacy" element={<LegalPage kind="privacy" />} />
 
             {/* Book (if you want a page route; external booking still uses direct link) */}
             <Route path="/book" element={<BookPage />} />

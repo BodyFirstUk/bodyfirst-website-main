@@ -5,6 +5,7 @@ import AppShell from './AppShell';
 import { servicesData } from './data/servicesData';
 import { treatmentCategories } from './data/whatWeTreatData';
 import { seoConfig } from './data/seoConfig';
+import { locationsData } from './data/locationsData';
 
 // ─── Route list ────────────────────────────────────────────────────────────
 export const routes: string[] = [
@@ -18,6 +19,9 @@ export const routes: string[] = [
   '/what-we-treat',
   ...servicesData.map((s) => `/services/${s.slug}`),
   ...treatmentCategories.map((c) => `/what-we-treat/${c.slug}`),
+  ...locationsData.map((l) => `/locations/${l.slug}`),
+  '/terms',
+  '/privacy',
 ];
 
 // ─── Per-page SEO meta ─────────────────────────────────────────────────────
@@ -33,6 +37,15 @@ export function getPageMeta(url: string): { title: string; description: string; 
   if (url === '/services')   return { title: seoConfig.services.title,   description: seoConfig.services.description,   canonical: `${BASE_URL}/services` };
   if (url === '/what-we-treat') return { title: seoConfig.whatWeTreat.title, description: seoConfig.whatWeTreat.description, canonical: `${BASE_URL}/what-we-treat` };
   if (url === '/book')       return { title: 'Book an Appointment | Body First UK', description: 'Book your physiotherapy appointment online at Body First UK, Hampton Hill, London.', canonical: `${BASE_URL}/book` };
+
+  if (url === '/terms')   return { title: 'Terms & Conditions | Body First UK', description: 'Terms and conditions for appointments, payments and cancellations at Body First UK physiotherapy clinic, Hampton Hill, London.', canonical: `${BASE_URL}/terms` };
+  if (url === '/privacy') return { title: 'Privacy Policy | Body First UK', description: 'How Body First UK, Hampton Hill, collects, uses and protects your personal and health information. Read our privacy policy.', canonical: `${BASE_URL}/privacy` };
+
+  if (url.startsWith('/locations/')) {
+    const slug = url.slice('/locations/'.length);
+    const loc = locationsData.find((l) => l.slug === slug);
+    if (loc) return { title: loc.seoTitle, description: loc.seoDescription, canonical: `${BASE_URL}/locations/${slug}` };
+  }
 
   if (url.startsWith('/services/')) {
     const slug = url.slice('/services/'.length);
