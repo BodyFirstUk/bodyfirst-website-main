@@ -83,6 +83,62 @@ export const locationsData: LocationInfo[] = [
       "From Sunbury we're about 10–12 minutes by car via the A308 through Hampton. Kempton Park and Sunbury Cross are on the way, and there's parking around Hampton Hill High Street when you arrive.",
     nearbyAreas: ["Sunbury-on-Thames", "Kempton Park", "Hampton", "Ashford", "Shepperton"],
   },
+  {
+    slug: "kingston",
+    name: "Kingston upon Thames",
+    seoTitle: "Physiotherapy in Kingston upon Thames | Body First UK",
+    seoDescription:
+      "Physiotherapy for Kingston upon Thames patients at Body First UK, Hampton Hill — back pain, sports injuries & rehab from £65. HCPC-registered physios. Book now.",
+    intro: [
+      "Many of our patients travel from Kingston upon Thames to Body First UK in Hampton Hill for physiotherapy with a proper assessment and a plan that progresses — not the same treatment repeated every visit. We treat back and neck pain, running and gym injuries, shoulder and knee problems, and post-surgical rehabilitation.",
+      "Alongside hands-on physiotherapy we offer sports massage, shockwave therapy, dry needling, osteopathy and foot scan & gait analysis — popular with Kingston's many runners and cyclists along the Thames towpath. We accept Bupa, AXA, Aviva, Vitality and other major insurers, and self-pay treatment starts from £65.",
+    ],
+    travelNote:
+      "From Kingston town centre we're about 15 minutes by car via the A308 past Hampton Court Palace, or by train to Hampton station via Teddington. The 111 bus from Kingston also stops near the clinic.",
+    nearbyAreas: ["Kingston upon Thames", "Hampton Wick", "Teddington", "New Malden", "Surbiton"],
+  },
+  {
+    slug: "molesey",
+    name: "Molesey",
+    seoTitle: "Physiotherapy in Molesey | Physio Clinic — Body First UK",
+    seoDescription:
+      "Looking for a physiotherapist in East or West Molesey? Body First UK is just over Hampton Court Bridge — expert physio from £65, evenings & Sundays. Book today.",
+    intro: [
+      "Body First UK is just over Hampton Court Bridge from Molesey — one of the closest physiotherapy clinics for East and West Molesey residents. We help patients with back pain and sciatica, sports injuries from the local cricket, football and rowing clubs, joint pain, and rehabilitation after operations.",
+      "Your first visit includes a full assessment and honest advice about what will help, how many sessions you're likely to need, and what you can do at home to speed things up. Evening appointments until 8pm and Sunday opening make it easy to fit treatment around work.",
+    ],
+    travelNote:
+      "From East Molesey we're around 5 minutes by car across Hampton Court Bridge and along the A308; from West Molesey about 10 minutes via Hampton. The 411 and 461 buses stop on Hampton Hill High Street.",
+    nearbyAreas: ["East Molesey", "West Molesey", "Hampton Court", "Hampton", "Thames Ditton"],
+  },
+  {
+    slug: "esher",
+    name: "Esher",
+    seoTitle: "Physiotherapy in Esher | Physio Clinic — Body First UK",
+    seoDescription:
+      "Physiotherapy for Esher patients at Body First UK, Hampton Hill — sports injuries, back pain, shockwave therapy from £65. HCPC-registered. Book online today.",
+    intro: [
+      "Patients from Esher choose Body First UK in Hampton Hill for thorough, evidence-based physiotherapy. We regularly treat golf and tennis injuries from Esher's clubs, running injuries, back and neck pain, and longer-standing problems like tendon pain — where our shockwave therapy service can help when standard treatment has stalled.",
+      "Every plan is built around your goals, whether that's getting back on the golf course, training without pain, or simply sleeping comfortably again. We're registered with all major insurers and publish our prices openly, with treatment from £65.",
+    ],
+    travelNote:
+      "From Esher High Street we're about 15 minutes by car via Hampton Court and the A308. Esher station connects to Hampton Court station, a short bus or taxi ride from the clinic.",
+    nearbyAreas: ["Esher", "Claygate", "Hinchley Wood", "East Molesey", "Thames Ditton"],
+  },
+  {
+    slug: "epsom",
+    name: "Epsom",
+    seoTitle: "Physiotherapy in Epsom | Physio Clinic — Body First UK",
+    seoDescription:
+      "Worth the trip from Epsom: Body First UK in Hampton Hill offers expert physiotherapy, shockwave therapy & gait analysis from £65. HCPC-registered. Book online.",
+    intro: [
+      "Some of our Epsom patients first come to Body First UK for a specific service — shockwave therapy for stubborn tendon pain, or foot scan & gait analysis for running injuries — and stay for the quality of care. Our Hampton Hill clinic combines hands-on physiotherapy with honest advice and measurable progress at every session.",
+      "We treat back and neck pain, sports injuries, joint problems and post-surgical rehabilitation, and we're registered with Bupa, AXA, Aviva, Vitality and other major insurers. With weekday appointments until 8pm, an after-work visit from Epsom is straightforward.",
+    ],
+    travelNote:
+      "From Epsom we're around 25 minutes by car via the A240 and A308 through Kingston and Hampton Court. Epsom station trains run to Raynes Park and Wimbledon, where you can connect towards Hampton Court and Hampton.",
+    nearbyAreas: ["Epsom", "Ewell", "Stoneleigh", "Ashtead", "Chessington"],
+  },
 ];
 
 export const findLocationBySlug = (slug: string): LocationInfo | undefined =>
