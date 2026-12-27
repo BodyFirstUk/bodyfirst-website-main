@@ -21,6 +21,8 @@ export interface TreatmentCategory {
   conditions: Condition[];
   heroImage?: string;
   heroAlt?: string;
+  seoTitle?: string;
+  seoDescription?: string;
   detailContent: {
     overview: string;
     sections: ContentSection[];
@@ -31,6 +33,8 @@ export interface TreatmentCategory {
 export const treatmentCategories: TreatmentCategory[] = [
   {
     slug: "head-jaw-pain",
+    seoTitle: "Headache, Migraine & TMJ Treatment Hampton Hill | Body First",
+    seoDescription: "Specialist treatment in Hampton Hill for headaches, migraines, TMJ and jaw pain. We treat the neck and jaw causes others miss. Book an assessment today.",
     title: "Head & Jaw",
     shortDescription: "Specialized treatment for headaches, migraines, TMJ disorders, and facial pain.",
     icon: "🧠",
@@ -120,6 +124,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "neck-pain",
+    seoTitle: "Neck Pain Treatment in Hampton Hill | Body First UK",
+    seoDescription: "Neck pain, stiffness and whiplash treatment in Hampton Hill by HCPC-registered physios. Hands-on care plus exercises that work. Book an assessment today.",
     title: "Neck",
     shortDescription: "Expert care for neck pain, stiffness, whiplash, and cervical spine conditions.",
     icon: "🦴",
@@ -210,6 +216,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "shoulder-pain",
+    seoTitle: "Shoulder Pain Treatment in Hampton Hill | Body First UK",
+    seoDescription: "Frozen shoulder, rotator cuff and shoulder pain treatment in Hampton Hill. Expert physio to restore movement and strength without surgery. Book today.",
     title: "Shoulder",
     shortDescription: "Comprehensive treatment for rotator cuff injuries, frozen shoulder, and shoulder instability.",
     icon: "💪",
@@ -300,6 +308,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "back-spine-pain",
+    seoTitle: "Back Pain & Sciatica Treatment in Hampton Hill | Body First",
+    seoDescription: "Back pain and sciatica treatment in Hampton Hill. We find the cause — disc, nerve or muscle — and build your recovery plan. From £65. Book an assessment.",
     title: "Back & Spine",
     shortDescription: "Effective treatment for lower back pain, sciatica, disc injuries, and spinal conditions.",
     icon: "🏥",
@@ -391,6 +401,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "elbow-pain",
+    seoTitle: "Tennis & Golfer's Elbow Treatment Hampton Hill | Body First",
+    seoDescription: "Tennis elbow and golfer's elbow treatment in Hampton Hill. Evidence-based physio and loading programmes to settle pain for good. Book an assessment.",
     title: "Elbow",
     shortDescription: "Specialized care for tennis elbow, golfer's elbow, and other elbow conditions.",
     icon: "🎾",
@@ -482,6 +494,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "hand-wrist-pain",
+    seoTitle: "Hand & Wrist Pain Treatment in Hampton Hill | Body First UK",
+    seoDescription: "Hand and wrist pain treatment in Hampton Hill — carpal tunnel, sprains and arthritis. Specialist physio assessment and treatment plan. Book today.",
     title: "Hand & Wrist",
     shortDescription: "Expert treatment for carpal tunnel, wrist sprains, arthritis, and hand conditions.",
     icon: "✋",
@@ -573,6 +587,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "hip-groin-pain",
+    seoTitle: "Hip & Groin Pain Treatment in Hampton Hill | Body First UK",
+    seoDescription: "Hip and groin pain treatment in Hampton Hill — strains, bursitis and arthritis. Expert physio to get you moving comfortably again. Book an assessment.",
     title: "Hip & Groin",
     shortDescription: "Comprehensive care for hip pain, groin strains, bursitis, and hip arthritis.",
     icon: "🦵",
@@ -664,6 +680,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "knee-pain",
+    seoTitle: "Knee Pain Treatment in Hampton Hill | Body First UK",
+    seoDescription: "Knee pain treatment in Hampton Hill — ACL, meniscus, runner's knee and arthritis. Specialist physio assessment and a step-by-step rehab plan. Book now.",
     title: "Knee",
     shortDescription: "Specialized treatment for ACL injuries, meniscus tears, patellofemoral pain, and knee arthritis.",
     icon: "🦿",
@@ -755,6 +773,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "foot-ankle-pain",
+    seoTitle: "Foot & Ankle Pain Treatment in Hampton Hill | Body First UK",
+    seoDescription: "Foot and ankle pain treatment in Hampton Hill — plantar fasciitis, sprains and Achilles pain. Expert physio and gait assessment. Book an appointment today.",
     title: "Foot & Ankle",
     shortDescription: "Expert care for ankle sprains, plantar fasciitis, Achilles tendinopathy, and foot pain.",
     icon: "👣",
@@ -846,6 +866,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "sports-injuries",
+    seoTitle: "Sports Injury Treatment in Hampton Hill | Body First UK",
+    seoDescription: "Sports injury treatment in Hampton Hill for runners, footballers and gym injuries. Fast assessment, hands-on treatment and return-to-sport rehab. Book now.",
     title: "Sports Injuries",
     shortDescription: "Specialized rehabilitation for athletic injuries and return-to-sport programs.",
     icon: "⚽",
@@ -937,6 +959,8 @@ export const treatmentCategories: TreatmentCategory[] = [
   },
   {
     slug: "post-surgery-rehab",
+    seoTitle: "Post-Surgery Rehab in Hampton Hill, London | Body First UK",
+    seoDescription: "Post-surgery rehabilitation in Hampton Hill after knee, hip, shoulder or spinal surgery. Structured physio rehab to restore strength and movement. Book now.",
     title: "Post-Surgery Rehab",
     shortDescription: "Comprehensive rehabilitation following orthopedic surgery and joint replacement.",
     icon: "🏥",

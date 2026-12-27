@@ -11,6 +11,8 @@ export interface Service {
   name: string;
   shortDescription: string;
   heroDescription: string;
+  seoTitle?: string;
+  seoDescription?: string;
   heroImage?: string;
   heroAlt?: string;
   sections: ServiceSection[];
@@ -19,6 +21,8 @@ export interface Service {
 export const servicesData: Service[] = [
   {
     slug: "physiotherapy",
+    seoTitle: "Physiotherapy in Hampton Hill | Physio Clinic — Body First UK",
+    seoDescription: "Expert physiotherapy in Hampton Hill, London. HCPC-registered physios treating pain, injury and post-surgery rehab. From £65 — book online or call today.",
     name: "Physiotherapy",
     shortDescription:
       "Evidence-based treatment to restore movement and function after injury or chronic pain.",
@@ -83,6 +87,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "osteopathy",
+    seoTitle: "Osteopathy in Hampton Hill, London | Body First UK",
+    seoDescription: "Osteopathy in Hampton Hill — gentle hands-on treatment for back, neck and joint pain, improving mobility and relieving tension. Book an assessment today.",
     name: "Osteopathy",
     shortDescription:
       "Whole-body manual therapy to restore balance, relieve pain, and improve overall function.",
@@ -150,6 +156,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "sports-massage",
+    seoTitle: "Sports Massage in Hampton Hill, London | Body First UK",
+    seoDescription: "Deep-tissue sports massage in Hampton Hill to ease muscle pain, speed recovery and prevent injury. Evening & Sunday appointments. Book online today.",
     name: "Sports Massage",
     shortDescription:
       "Deep tissue massage techniques to enhance performance, aid recovery, and prevent injuries.",
@@ -215,6 +223,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "dry-needling",
+    seoTitle: "Dry Needling in Hampton Hill, London | Body First UK",
+    seoDescription: "Dry needling in Hampton Hill to release trigger points, tight muscles and stubborn pain. Delivered by HCPC-registered physios. Book your session today.",
     name: "Dry Needling",
     shortDescription:
       "Targeted needle therapy to release muscle trigger points and reduce pain effectively.",
@@ -280,6 +290,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "foot-scan-gait-analysis",
+    seoTitle: "Foot Scan & Gait Analysis in Hampton Hill | Body First UK",
+    seoDescription: "Foot scan & gait analysis in Hampton Hill to find the cause of foot, knee and running pain. Advanced biomechanical assessment with a clear plan. Book now.",
     name: "Foot Scan and Gait Analysis",
     shortDescription:
       "Advanced biomechanical assessment to identify movement issues and optimize foot function.",
@@ -347,6 +359,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "ultrasound-therapy",
+    seoTitle: "Ultrasound Therapy in Hampton Hill, London | Body First UK",
+    seoDescription: "Ultrasound therapy in Hampton Hill to reduce inflammation and speed healing of deep tissue injuries, as part of your physio plan. Book an assessment today.",
     name: "Ultrasound Therapy",
     shortDescription:
       "Therapeutic ultrasound waves to accelerate healing and reduce inflammation in deep tissues.",
@@ -412,6 +426,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "shockwave-therapy",
+    seoTitle: "Shockwave Therapy in Hampton Hill, London | Body First UK",
+    seoDescription: "Shockwave therapy in Hampton Hill for plantar fasciitis, tendon pain and chronic injuries that won't heal. Evidence-based treatment from £65. Book today.",
     name: "Shockwave Therapy",
     shortDescription:
       "High-energy acoustic waves to treat chronic pain and stimulate natural healing processes.",
@@ -477,6 +493,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "cupping",
+    seoTitle: "Cupping Therapy in Hampton Hill, London | Body First UK",
+    seoDescription: "Cupping therapy in Hampton Hill to release muscle tension, improve circulation and aid recovery. Combined with expert physio care. Book online today.",
     name: "Cupping Therapy",
     shortDescription:
       "Traditional therapy using suction cups to improve circulation and release muscle tension.",
@@ -542,6 +560,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "lymphatic-drainage",
+    seoTitle: "Lymphatic Drainage in Hampton Hill, London | Body First UK",
+    seoDescription: "Manual lymphatic drainage in Hampton Hill to reduce swelling, support recovery after surgery and boost circulation. Gentle specialist treatment. Book today.",
     name: "Lymphatic Drainage",
     shortDescription:
       "Specialized massage technique to reduce swelling and support immune system function.",
@@ -608,6 +628,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "compression-therapy",
+    seoTitle: "Compression Therapy in Hampton Hill | Body First UK",
+    seoDescription: "Compression therapy in Hampton Hill to boost circulation, speed muscle recovery and reduce swelling after training or injury. Book your session today.",
     name: "Compression Therapy",
     shortDescription:
       "Advanced pneumatic compression to enhance recovery and reduce muscle soreness.",
@@ -674,6 +696,8 @@ export const servicesData: Service[] = [
 
   {
     slug: "cryoair-therapy",
+    seoTitle: "CryoAir Therapy in Hampton Hill, London | Body First UK",
+    seoDescription: "CryoAir cold therapy in Hampton Hill to reduce pain, inflammation and swelling, and speed recovery from sports injuries. Book your session today.",
     name: "Cryoair Therapy",
     shortDescription:
       "Targeted cold therapy to reduce pain, inflammation, and accelerate healing.",
